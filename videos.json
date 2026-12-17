@@ -11,8 +11,8 @@
     "createdAt": "2026-12-16T22:00:03Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 56,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 58,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -27,7 +27,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 10,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -41,8 +41,8 @@
     "createdAt": "2026-12-16T21:07:34Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 858,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1118,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -56,8 +56,8 @@
     "createdAt": "2026-12-16T20:02:54Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1511,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1686,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -71,8 +71,8 @@
     "createdAt": "2026-12-16T20:00:36Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1287,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1423,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -86,8 +86,8 @@
     "createdAt": "2026-12-16T19:00:17Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 325,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 683,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -102,7 +102,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1102,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -116,8 +116,8 @@
     "createdAt": "2026-12-16T19:00:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 165,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 209,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -132,7 +132,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1152,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -146,8 +146,8 @@
     "createdAt": "2026-12-16T23:05:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 464,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 654,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -161,8 +161,8 @@
     "createdAt": "2026-12-16T23:02:48Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 692,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 796,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -176,8 +176,8 @@
     "createdAt": "2026-12-16T22:45:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 869,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1016,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -191,9 +191,9 @@
     "createdAt": "2026-12-16T22:10:37Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 9240,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 2615
+    "viewCount": 17294,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
+    "concurrentViewers": 4196
   },
   {
     "platform": "YouTube",
@@ -206,10 +206,9 @@
     "summary": "",
     "createdAt": "2026-12-16T21:03:33Z",
     "source": "youtube-api",
-    "isLive": true,
-    "viewCount": 20078,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 2964
+    "isLive": false,
+    "viewCount": 30205,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -223,8 +222,8 @@
     "createdAt": "2026-12-16T21:00:17Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 526,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 608,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -238,8 +237,8 @@
     "createdAt": "2026-12-16T21:00:19Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 922,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1268,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -252,10 +251,9 @@
     "summary": "",
     "createdAt": "2026-12-16T19:48:27Z",
     "source": "youtube-api",
-    "isLive": true,
-    "viewCount": 13117,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 1761
+    "isLive": false,
+    "viewCount": 19498,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -269,8 +267,8 @@
     "createdAt": "2026-12-16T19:13:48Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 921,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1079,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -284,8 +282,8 @@
     "createdAt": "2026-12-16T18:57:22Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2701,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 3101,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -299,8 +297,8 @@
     "createdAt": "2026-12-16T18:00:33Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 5919,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 7006,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -314,8 +312,8 @@
     "createdAt": "2026-12-16T18:00:35Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 3363,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 6399,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -329,8 +327,8 @@
     "createdAt": "2026-12-16T23:52:45Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 177,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 275,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -345,7 +343,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -359,8 +357,8 @@
     "createdAt": "2026-12-16T23:00:39Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 626,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 944,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -375,7 +373,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -390,7 +388,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -404,8 +402,8 @@
     "createdAt": "2026-12-16T22:00:20Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 222,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 226,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -420,7 +418,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -435,7 +433,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 286,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -449,8 +447,8 @@
     "createdAt": "2026-12-16T21:00:07Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 3546,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 4171,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -465,7 +463,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 8,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -480,7 +478,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 8,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -495,7 +493,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -510,7 +508,7 @@
     "source": "youtube-api",
     "isLive": true,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
     "concurrentViewers": 1
   },
   {
@@ -526,8 +524,8 @@
     "source": "youtube-api",
     "isLive": true,
     "viewCount": 4,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 3
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
+    "concurrentViewers": 2
   },
   {
     "platform": "YouTube",
@@ -542,7 +540,7 @@
     "source": "youtube-api",
     "isLive": true,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -557,7 +555,7 @@
     "source": "youtube-api",
     "isLive": true,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
     "concurrentViewers": 1
   },
   {
@@ -572,9 +570,9 @@
     "createdAt": "2026-12-17T00:19:29Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 228,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 12
+    "viewCount": 666,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
+    "concurrentViewers": 5
   },
   {
     "platform": "YouTube",
@@ -588,8 +586,8 @@
     "createdAt": "2026-12-17T00:15:26Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 3,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -603,9 +601,9 @@
     "createdAt": "2026-12-17T00:11:14Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 3
+    "viewCount": 3,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
+    "concurrentViewers": 4
   },
   {
     "platform": "YouTube",
@@ -619,9 +617,9 @@
     "createdAt": "2026-12-17T00:10:35Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 10,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
-    "concurrentViewers": 1
+    "viewCount": 13,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
+    "concurrentViewers": 3
   },
   {
     "platform": "YouTube",
@@ -634,9 +632,9 @@
     "summary": "",
     "createdAt": "2026-12-17T00:08:38Z",
     "source": "youtube-api",
-    "isLive": true,
+    "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -650,8 +648,8 @@
     "createdAt": "2026-12-17T00:08:00Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 8,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z",
+    "viewCount": 12,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z",
     "concurrentViewers": 2
   },
   {
@@ -665,9 +663,9 @@
     "summary": "",
     "createdAt": "2026-12-17T00:06:01Z",
     "source": "youtube-api",
-    "isLive": true,
+    "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -681,8 +679,8 @@
     "createdAt": "2026-12-17T00:05:58Z",
     "source": "youtube-api",
     "isLive": true,
-    "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 8,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -696,8 +694,8 @@
     "createdAt": "2026-12-16T17:17:33Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 6695,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 6904,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -712,7 +710,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -727,7 +725,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 908,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -741,8 +739,8 @@
     "createdAt": "2026-12-16T16:04:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2380,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2535,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -757,7 +755,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 83,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -771,8 +769,8 @@
     "createdAt": "2026-12-16T16:00:22Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 530,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 562,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -786,8 +784,8 @@
     "createdAt": "2026-12-16T15:00:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 75549,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 81073,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -802,7 +800,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1148,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -816,8 +814,8 @@
     "createdAt": "2026-12-16T14:48:51Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 494,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 536,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -832,7 +830,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -846,8 +844,8 @@
     "createdAt": "2026-12-16T13:07:16Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 21678,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 22961,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -861,8 +859,8 @@
     "createdAt": "2026-12-16T12:30:16Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 52947,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 53670,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -876,8 +874,8 @@
     "createdAt": "2026-12-16T17:15:19Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 280,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 296,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -891,8 +889,8 @@
     "createdAt": "2026-12-16T16:43:44Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1522,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1607,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -906,8 +904,8 @@
     "createdAt": "2026-12-16T16:41:32Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 3270,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 3566,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -921,8 +919,8 @@
     "createdAt": "2026-12-16T16:38:45Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1149,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1151,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -936,8 +934,8 @@
     "createdAt": "2026-12-16T15:58:53Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1159,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1292,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -951,8 +949,8 @@
     "createdAt": "2026-12-16T15:58:44Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 925,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 975,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -966,8 +964,8 @@
     "createdAt": "2026-12-16T15:53:18Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 8983,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 10050,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -982,7 +980,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1195,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -997,7 +995,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1294,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1011,8 +1009,8 @@
     "createdAt": "2026-12-16T15:40:13Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 6288,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 6461,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1026,8 +1024,8 @@
     "createdAt": "2026-12-16T15:32:19Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 25365,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 26398,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1041,8 +1039,8 @@
     "createdAt": "2026-12-16T15:32:32Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 36070,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 36407,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1057,7 +1055,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1071,8 +1069,8 @@
     "createdAt": "2026-12-16T17:09:17Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 557,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 631,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1087,7 +1085,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1101,8 +1099,8 @@
     "createdAt": "2026-12-16T17:00:13Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 3795,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 4166,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1117,7 +1115,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1173,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1132,7 +1130,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 856,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1147,7 +1145,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 15,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1161,8 +1159,8 @@
     "createdAt": "2026-12-16T15:00:33Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 36648,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 38760,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1177,7 +1175,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 901,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1192,7 +1190,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1206,8 +1204,8 @@
     "createdAt": "2026-12-16T13:31:00Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2495,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2651,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1222,7 +1220,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1108,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1237,7 +1235,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 57,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1251,8 +1249,8 @@
     "createdAt": "2026-12-16T18:04:44Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 52,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 53,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1267,7 +1265,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 7,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1282,7 +1280,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1296,8 +1294,8 @@
     "createdAt": "2026-12-16T17:57:41Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 32,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 38,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1312,7 +1310,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 898,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1327,7 +1325,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 12,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1342,7 +1340,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 35,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1357,7 +1355,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2330,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1372,7 +1370,7 @@
     "source": "youtube-api",
     "isLive": true,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1387,7 +1385,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 785,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1402,7 +1400,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1416,8 +1414,8 @@
     "createdAt": "2026-12-16T12:00:17Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 7224,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 7284,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1431,8 +1429,8 @@
     "createdAt": "2026-12-16T12:00:41Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1078,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1111,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1446,8 +1444,8 @@
     "createdAt": "2026-12-16T12:00:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 74626,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 76983,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1461,8 +1459,8 @@
     "createdAt": "2026-12-16T11:03:50Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 95460,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 95923,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1476,8 +1474,8 @@
     "createdAt": "2026-12-16T09:52:19Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1169,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1174,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1491,8 +1489,8 @@
     "createdAt": "2026-12-16T09:45:25Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1437,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1623,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1507,7 +1505,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1521,8 +1519,8 @@
     "createdAt": "2026-12-16T09:00:25Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 12861,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 13024,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1536,8 +1534,8 @@
     "createdAt": "2026-12-16T07:29:39Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 5083,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 5202,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1551,8 +1549,8 @@
     "createdAt": "2026-12-16T07:26:02Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 155,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 158,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1567,7 +1565,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1256,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1581,8 +1579,8 @@
     "createdAt": "2026-12-16T12:13:04Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 104842,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 105155,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1596,8 +1594,8 @@
     "createdAt": "2026-12-16T12:00:03Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 44528,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 45058,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1611,8 +1609,8 @@
     "createdAt": "2026-12-16T12:00:26Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 42028,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 42120,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1626,8 +1624,8 @@
     "createdAt": "2026-12-16T11:54:03Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 44633,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 44715,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1641,8 +1639,8 @@
     "createdAt": "2026-12-16T11:38:55Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 48538,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 49509,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1656,8 +1654,8 @@
     "createdAt": "2026-12-16T11:30:22Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1161,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1167,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1671,8 +1669,8 @@
     "createdAt": "2026-12-16T11:30:12Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 268283,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 283404,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1686,8 +1684,8 @@
     "createdAt": "2026-12-16T11:30:00Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 4189,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 5465,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1701,8 +1699,8 @@
     "createdAt": "2026-12-16T11:19:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 50466,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 51112,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1716,8 +1714,8 @@
     "createdAt": "2026-12-16T11:10:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 50665,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 51499,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1731,8 +1729,8 @@
     "createdAt": "2026-12-16T11:10:34Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 44307,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 44565,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1746,8 +1744,8 @@
     "createdAt": "2026-12-16T11:01:23Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 56751,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 58179,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1761,8 +1759,8 @@
     "createdAt": "2026-12-16T11:48:36Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 29,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 30,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1777,7 +1775,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1791,8 +1789,8 @@
     "createdAt": "2026-12-16T10:00:27Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1290,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1288,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1807,7 +1805,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1043,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1821,8 +1819,8 @@
     "createdAt": "2026-12-16T09:09:39Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 8780,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 12770,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1836,8 +1834,8 @@
     "createdAt": "2026-12-16T09:00:34Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 13581,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 13803,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1851,8 +1849,8 @@
     "createdAt": "2026-12-16T08:59:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2169,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2253,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1867,7 +1865,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1882,7 +1880,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1896,8 +1894,8 @@
     "createdAt": "2026-12-16T06:55:42Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1214,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1210,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1911,8 +1909,8 @@
     "createdAt": "2026-12-16T06:30:45Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1243,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1245,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1926,8 +1924,8 @@
     "createdAt": "2026-12-16T06:30:17Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 402,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 418,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1942,7 +1940,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1957,7 +1955,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1972,7 +1970,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -1987,7 +1985,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 288,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2001,8 +1999,8 @@
     "createdAt": "2026-12-16T12:13:42Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 24,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 20,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2017,7 +2015,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2032,7 +2030,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2062,7 +2060,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 78,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2077,7 +2075,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 7,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2092,7 +2090,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 111,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2107,7 +2105,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 41,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2122,7 +2120,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 12,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2136,8 +2134,8 @@
     "createdAt": "2026-12-16T01:15:29Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1151,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1150,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2151,8 +2149,8 @@
     "createdAt": "2026-12-16T01:00:09Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1275,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1285,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2166,8 +2164,8 @@
     "createdAt": "2026-12-16T00:53:53Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 647,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 648,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2182,7 +2180,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1022,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2196,8 +2194,8 @@
     "createdAt": "2026-12-15T20:31:52Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 4199,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 4217,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2211,8 +2209,8 @@
     "createdAt": "2026-12-15T20:20:18Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 17717,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 17881,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2226,8 +2224,8 @@
     "createdAt": "2026-12-15T19:16:20Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 941,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 942,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2241,8 +2239,8 @@
     "createdAt": "2026-12-15T17:15:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1303,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1302,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2257,7 +2255,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1208,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2272,7 +2270,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1449,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2286,8 +2284,8 @@
     "createdAt": "2026-12-16T06:16:17Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 236391,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 237018,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2301,8 +2299,8 @@
     "createdAt": "2026-12-16T06:11:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 37515,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 37539,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2316,8 +2314,8 @@
     "createdAt": "2026-12-16T06:08:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 30362,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 30847,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2331,8 +2329,8 @@
     "createdAt": "2026-12-16T06:00:28Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 130857,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 130937,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2346,8 +2344,8 @@
     "createdAt": "2026-12-16T05:58:45Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1440,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1468,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2361,8 +2359,8 @@
     "createdAt": "2026-12-16T05:55:39Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 67478,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 67570,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2376,8 +2374,8 @@
     "createdAt": "2026-12-16T05:50:38Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 18194,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 18207,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2391,8 +2389,8 @@
     "createdAt": "2026-12-16T05:50:14Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 43847,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 45204,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2406,8 +2404,8 @@
     "createdAt": "2026-12-16T05:38:35Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 30312,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 30596,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2421,8 +2419,8 @@
     "createdAt": "2026-12-16T05:30:16Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1488,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1498,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2436,8 +2434,8 @@
     "createdAt": "2026-12-16T05:29:09Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 42040,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 43031,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2452,7 +2450,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1560,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2467,7 +2465,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2458,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2482,7 +2480,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5201,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2497,7 +2495,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2512,7 +2510,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2527,7 +2525,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2542,7 +2540,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 16,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2556,8 +2554,8 @@
     "createdAt": "2026-12-16T02:00:38Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 298,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 304,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2572,7 +2570,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 242,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2586,8 +2584,8 @@
     "createdAt": "2026-12-16T00:50:10Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 17358,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 17901,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2602,7 +2600,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 36,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2616,8 +2614,8 @@
     "createdAt": "2026-12-16T00:00:16Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 974,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 978,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2632,7 +2630,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2647,7 +2645,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2662,7 +2660,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 9,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2677,7 +2675,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 618,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2692,7 +2690,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2707,7 +2705,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2722,7 +2720,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 7,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2737,7 +2735,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2752,7 +2750,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2767,7 +2765,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2782,7 +2780,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 81,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2813,7 +2811,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2827,8 +2825,8 @@
     "createdAt": "2026-12-16T00:00:24Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 955,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 964,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2842,8 +2840,8 @@
     "createdAt": "2026-12-15T23:48:50Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2443,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2525,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2858,7 +2856,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 9,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2872,8 +2870,8 @@
     "createdAt": "2026-12-15T22:47:53Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1247,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1252,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2888,7 +2886,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2903,7 +2901,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2917,8 +2915,8 @@
     "createdAt": "2026-12-15T20:59:13Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1080,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1085,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2933,7 +2931,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2947,8 +2945,8 @@
     "createdAt": "2026-12-15T19:24:15Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 949,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 950,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2963,7 +2961,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1145,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2978,7 +2976,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1142,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -2992,8 +2990,8 @@
     "createdAt": "2026-12-16T00:15:14Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 58138,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 58228,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3007,8 +3005,8 @@
     "createdAt": "2026-12-16T00:02:37Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 23550,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 23552,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3023,7 +3021,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 41415,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3037,8 +3035,8 @@
     "createdAt": "2026-12-15T23:00:31Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1310,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1313,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3053,7 +3051,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1120,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3068,7 +3066,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1375,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3082,8 +3080,8 @@
     "createdAt": "2026-12-15T22:52:44Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1415,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1417,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3098,7 +3096,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1367,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3112,8 +3110,8 @@
     "createdAt": "2026-12-15T22:27:57Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 912,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 915,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3127,8 +3125,8 @@
     "createdAt": "2026-12-15T22:21:42Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 184584,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 184784,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3142,8 +3140,8 @@
     "createdAt": "2026-12-15T22:08:31Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 24180,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 24235,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3158,7 +3156,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1011,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3173,7 +3171,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1129,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3188,7 +3186,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3203,7 +3201,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1187,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3218,7 +3216,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3232,8 +3230,8 @@
     "createdAt": "2026-12-15T21:55:57Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 11213,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 11578,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3247,8 +3245,8 @@
     "createdAt": "2026-12-15T20:50:31Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 46496,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 47097,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3263,7 +3261,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1626,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3278,7 +3276,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1271,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3293,7 +3291,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1555,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3307,8 +3305,8 @@
     "createdAt": "2026-12-15T18:38:14Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1103,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1111,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3323,7 +3321,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3338,7 +3336,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5525,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3353,7 +3351,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 63,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3368,7 +3366,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 59,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3398,7 +3396,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 12,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3413,7 +3411,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 983,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3428,7 +3426,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 16,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3443,7 +3441,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3458,7 +3456,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3472,8 +3470,8 @@
     "createdAt": "2026-12-15T23:45:21Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 116086,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 116087,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3488,7 +3486,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 12,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3503,7 +3501,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3518,7 +3516,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3533,7 +3531,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 998,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3548,7 +3546,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1315,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3562,8 +3560,8 @@
     "createdAt": "2026-12-15T16:00:33Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1889,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1897,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3577,8 +3575,8 @@
     "createdAt": "2026-12-15T16:00:20Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 27151,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 27202,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3593,7 +3591,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1079,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3608,7 +3606,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1349,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3623,7 +3621,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5635,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3637,8 +3635,8 @@
     "createdAt": "2026-12-15T14:50:09Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1527,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1555,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3653,7 +3651,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1030,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3667,8 +3665,8 @@
     "createdAt": "2026-12-15T14:00:19Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 8776,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 8855,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3682,8 +3680,8 @@
     "createdAt": "2026-12-15T10:54:43Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1374839,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1400550,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3698,7 +3696,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 710,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3713,7 +3711,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 14597,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3728,7 +3726,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1077,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3742,8 +3740,8 @@
     "createdAt": "2026-12-15T17:51:06Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 58726,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 59008,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3758,7 +3756,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 20410,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3772,8 +3770,8 @@
     "createdAt": "2026-12-15T17:00:10Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 37159,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 37410,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3787,8 +3785,8 @@
     "createdAt": "2026-12-15T16:49:55Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1378,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1379,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3802,8 +3800,8 @@
     "createdAt": "2026-12-15T16:40:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 34654,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 34801,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3817,8 +3815,8 @@
     "createdAt": "2026-12-15T16:27:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 28511,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 28512,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3832,8 +3830,8 @@
     "createdAt": "2026-12-15T16:25:51Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 17164,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 17179,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3847,8 +3845,8 @@
     "createdAt": "2026-12-15T15:59:51Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1483,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1481,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3862,8 +3860,8 @@
     "createdAt": "2026-12-15T15:41:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 16435,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 16540,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3877,8 +3875,8 @@
     "createdAt": "2026-12-15T15:41:45Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 12022,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 12067,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3893,7 +3891,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 18314,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3908,7 +3906,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1494,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3923,7 +3921,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3938,7 +3936,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1307,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3953,7 +3951,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11795,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3968,7 +3966,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1147,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3983,7 +3981,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -3997,8 +3995,8 @@
     "createdAt": "2026-12-15T13:58:39Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 25469,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 26159,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4012,8 +4010,8 @@
     "createdAt": "2026-12-15T13:51:37Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1118,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1117,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4028,7 +4026,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 32,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4043,7 +4041,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4057,8 +4055,8 @@
     "createdAt": "2026-12-15T03:35:37Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 170470,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 171056,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4073,7 +4071,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 41,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4088,7 +4086,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4103,7 +4101,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4118,7 +4116,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 34,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4133,7 +4131,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 17,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4148,7 +4146,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 137,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4163,7 +4161,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 4,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4178,7 +4176,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4192,8 +4190,8 @@
     "createdAt": "2026-12-15T18:03:18Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2538,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2537,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4208,7 +4206,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4223,7 +4221,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4238,7 +4236,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3138,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4253,7 +4251,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 8049,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4267,8 +4265,8 @@
     "createdAt": "2026-12-15T10:57:06Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 328262,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 329820,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4283,7 +4281,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 51436,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4297,8 +4295,8 @@
     "createdAt": "2026-12-15T09:27:31Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1465,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1466,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4312,8 +4310,8 @@
     "createdAt": "2026-12-15T04:32:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 10187,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 10420,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4327,8 +4325,8 @@
     "createdAt": "2026-12-15T04:29:13Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 44659,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 44656,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4342,8 +4340,8 @@
     "createdAt": "2026-12-15T03:00:10Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 20521,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 20538,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4357,8 +4355,8 @@
     "createdAt": "2026-12-15T02:00:29Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 707,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 730,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4372,8 +4370,8 @@
     "createdAt": "2026-12-15T01:00:02Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 16120,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 16569,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4388,7 +4386,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 8,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4402,8 +4400,8 @@
     "createdAt": "2026-12-15T12:00:25Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 48844,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 48845,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4417,8 +4415,8 @@
     "createdAt": "2026-12-15T12:00:38Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 29213,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 29502,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4432,8 +4430,8 @@
     "createdAt": "2026-12-15T12:00:00Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1923,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1993,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4448,7 +4446,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 51267,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4462,8 +4460,8 @@
     "createdAt": "2026-12-15T12:00:38Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1411,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1421,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4478,7 +4476,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 27543,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4492,8 +4490,8 @@
     "createdAt": "2026-12-15T11:56:55Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1459,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1464,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4507,8 +4505,8 @@
     "createdAt": "2026-12-15T11:55:23Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 123500,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 124098,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4523,7 +4521,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 42896,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4538,7 +4536,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 41652,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4552,8 +4550,8 @@
     "createdAt": "2026-12-15T11:30:15Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 8056,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 8060,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4568,7 +4566,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 52206,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4583,7 +4581,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1226,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4612,8 +4610,8 @@
     "createdAt": "2026-12-15T10:28:24Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 81900,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 82243,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4628,7 +4626,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4643,7 +4641,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2432,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4658,7 +4656,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4673,7 +4671,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1188,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4687,8 +4685,8 @@
     "createdAt": "2026-12-15T06:30:21Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2627,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2692,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4703,7 +4701,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4718,7 +4716,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1144,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4732,8 +4730,8 @@
     "createdAt": "2026-12-14T22:29:35Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2291,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2293,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4748,7 +4746,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4763,7 +4761,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4777,8 +4775,8 @@
     "createdAt": "2026-12-15T12:25:16Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 631,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 634,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4793,7 +4791,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 19,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4808,7 +4806,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4823,7 +4821,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4838,7 +4836,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4853,7 +4851,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4868,7 +4866,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 459,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4883,7 +4881,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 104,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4898,7 +4896,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 8,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4928,7 +4926,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 208,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4943,7 +4941,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1150,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4958,7 +4956,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4973,7 +4971,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1220,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -4988,7 +4986,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 64,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5002,8 +5000,8 @@
     "createdAt": "2026-12-15T01:45:27Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 549,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 551,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5018,7 +5016,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3757,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5033,7 +5031,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1605,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5047,8 +5045,8 @@
     "createdAt": "2026-12-15T01:00:35Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1742,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1744,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5063,7 +5061,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1065,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5078,7 +5076,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 396,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5092,8 +5090,8 @@
     "createdAt": "2026-12-14T12:00:09Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 18258,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 18312,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5107,8 +5105,8 @@
     "createdAt": "2026-12-15T06:30:14Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 197367,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 197689,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5123,7 +5121,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2300,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5138,7 +5136,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1421,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5152,8 +5150,8 @@
     "createdAt": "2026-12-15T05:30:11Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 5492,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 5503,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5168,7 +5166,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 27153,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5183,7 +5181,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2688,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5197,8 +5195,8 @@
     "createdAt": "2026-12-15T05:00:18Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 44413,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 44415,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5213,7 +5211,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1163,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5227,8 +5225,8 @@
     "createdAt": "2026-12-15T04:33:42Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 120050,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 120134,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5243,7 +5241,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1196,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5257,8 +5255,8 @@
     "createdAt": "2026-12-15T04:13:07Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 444273,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 445084,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5272,8 +5270,8 @@
     "createdAt": "2026-12-15T04:00:23Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 39174,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 39222,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5288,7 +5286,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5303,7 +5301,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5318,7 +5316,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1775,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5332,8 +5330,8 @@
     "createdAt": "2026-12-15T01:30:26Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 29,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 30,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5348,7 +5346,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1260,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5362,8 +5360,8 @@
     "createdAt": "2026-12-14T23:00:38Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 110403,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 110889,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5378,7 +5376,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5393,7 +5391,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 31,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5408,7 +5406,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1488,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5437,8 +5435,8 @@
     "createdAt": "2026-12-14T18:47:59Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 30112,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 30224,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5453,7 +5451,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1162,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5468,7 +5466,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5483,7 +5481,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 18,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5514,7 +5512,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 57,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5529,7 +5527,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5559,7 +5557,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 4695,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5573,8 +5571,8 @@
     "createdAt": "2026-12-15T06:17:27Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 37024,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 37033,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5589,7 +5587,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 9,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5604,7 +5602,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5619,7 +5617,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 22,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5634,7 +5632,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 91,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5649,7 +5647,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5664,7 +5662,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 22,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5679,7 +5677,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1438,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5694,7 +5692,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1248,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5709,7 +5707,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1297,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5724,7 +5722,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1314,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5739,7 +5737,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5754,7 +5752,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 7,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5769,7 +5767,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1220,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5784,7 +5782,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1057,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5799,7 +5797,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 982,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5814,7 +5812,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1460,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5829,7 +5827,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 13765,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5844,7 +5842,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1030,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5858,8 +5856,8 @@
     "createdAt": "2026-12-14T23:59:55Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 158108,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 158145,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5874,7 +5872,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 11352,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5889,7 +5887,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1203,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5903,8 +5901,8 @@
     "createdAt": "2026-12-14T23:00:23Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 26085,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 26378,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5919,7 +5917,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1014,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5933,8 +5931,8 @@
     "createdAt": "2026-12-14T22:01:04Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 38579,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 38654,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5948,8 +5946,8 @@
     "createdAt": "2026-12-14T21:40:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 36187,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 36216,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5964,7 +5962,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2931,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5979,7 +5977,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 14687,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -5993,8 +5991,8 @@
     "createdAt": "2026-12-14T20:45:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 73950,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 73997,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6009,7 +6007,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1232,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6024,7 +6022,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 808,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6039,7 +6037,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 395,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6054,7 +6052,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1353,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6068,8 +6066,8 @@
     "createdAt": "2026-12-14T21:00:34Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2033,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2080,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6084,7 +6082,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 91,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6099,7 +6097,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 2471,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6114,7 +6112,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1186,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6129,7 +6127,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1162,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6143,8 +6141,8 @@
     "createdAt": "2026-12-14T20:13:08Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1398,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1399,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6159,7 +6157,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3210,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6174,7 +6172,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1446,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6189,7 +6187,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 589,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6203,8 +6201,8 @@
     "createdAt": "2026-12-15T00:36:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 882,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 892,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6218,8 +6216,8 @@
     "createdAt": "2026-12-15T00:36:13Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 691,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 703,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6234,7 +6232,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6249,7 +6247,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6264,7 +6262,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6279,7 +6277,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 7,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6294,7 +6292,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 4,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6325,7 +6323,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 90,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6339,8 +6337,8 @@
     "createdAt": "2026-12-15T00:04:34Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 35,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 36,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6355,7 +6353,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 12,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6370,7 +6368,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6385,7 +6383,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 51,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6400,7 +6398,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 546,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6415,7 +6413,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1229,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6430,7 +6428,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6445,7 +6443,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 582,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6460,7 +6458,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1000,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6474,8 +6472,8 @@
     "createdAt": "2026-12-14T14:45:04Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1229,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1230,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6490,7 +6488,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 27872,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6505,7 +6503,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6520,7 +6518,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 94,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6534,8 +6532,8 @@
     "createdAt": "2026-12-14T14:00:30Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 126440,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 126651,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6550,7 +6548,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 597,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6565,7 +6563,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5548,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6579,8 +6577,8 @@
     "createdAt": "2026-12-14T16:20:00Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 14363,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 14390,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6594,8 +6592,8 @@
     "createdAt": "2026-12-14T16:20:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 67170,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 67350,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6609,8 +6607,8 @@
     "createdAt": "2026-12-14T16:15:19Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 4122,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 4124,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6625,7 +6623,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1257,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6639,8 +6637,8 @@
     "createdAt": "2026-12-14T15:47:29Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1086,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1088,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6655,7 +6653,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 35403,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6669,8 +6667,8 @@
     "createdAt": "2026-12-14T15:16:24Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1665,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1687,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6684,8 +6682,8 @@
     "createdAt": "2026-12-14T15:00:07Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 187120,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 187714,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6700,7 +6698,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 36080,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6715,7 +6713,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 36954,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6730,7 +6728,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6744,8 +6742,8 @@
     "createdAt": "2026-12-14T17:10:31Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1384,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1393,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6760,7 +6758,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6775,7 +6773,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6790,7 +6788,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3733,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6805,7 +6803,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 118,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6819,8 +6817,8 @@
     "createdAt": "2026-12-14T14:59:55Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1434,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1437,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6835,7 +6833,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6850,7 +6848,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1270,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6865,7 +6863,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 16829,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6880,7 +6878,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1282,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6894,8 +6892,8 @@
     "createdAt": "2026-12-14T13:20:09Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 28357,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 28393,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6910,7 +6908,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 27,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6925,7 +6923,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 14,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6940,7 +6938,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6955,7 +6953,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 10,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -6970,7 +6968,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 201,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7000,7 +6998,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 5081,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7015,7 +7013,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 374,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7030,7 +7028,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 605,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7045,7 +7043,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 123,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7060,7 +7058,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 4393,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7075,7 +7073,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 53,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7090,7 +7088,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 116,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7105,7 +7103,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 3865,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7120,7 +7118,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 37,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7135,7 +7133,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1376,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7150,7 +7148,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 16,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7164,8 +7162,8 @@
     "createdAt": "2026-12-14T09:56:57Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 19827,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 19873,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7180,7 +7178,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 16,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7194,8 +7192,8 @@
     "createdAt": "2026-12-14T08:00:10Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 120329,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 120545,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7210,7 +7208,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 99,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7225,7 +7223,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 774,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7240,7 +7238,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1208,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7255,7 +7253,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 17,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7269,8 +7267,8 @@
     "createdAt": "2026-12-14T12:06:57Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 89982,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 91029,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7285,7 +7283,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1682,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7300,7 +7298,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 6274,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7314,8 +7312,8 @@
     "createdAt": "2026-12-14T11:45:01Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 2020,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 2040,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7329,8 +7327,8 @@
     "createdAt": "2026-12-14T11:44:29Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 23550,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 23606,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7344,8 +7342,8 @@
     "createdAt": "2026-12-14T11:34:48Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 32995,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 33035,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7360,7 +7358,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 8429,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7375,7 +7373,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1213,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7389,8 +7387,8 @@
     "createdAt": "2026-12-14T11:00:23Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 232981,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 233003,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7405,7 +7403,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 38268,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7420,7 +7418,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 1212,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7435,7 +7433,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 144776,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7450,7 +7448,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 222,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7465,7 +7463,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 285,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7480,7 +7478,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 773,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7495,7 +7493,7 @@
     "source": "youtube-api",
     "isLive": false,
     "viewCount": 0,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "platform": "YouTube",
@@ -7509,8 +7507,8 @@
     "createdAt": "2026-12-14T06:30:20Z",
     "source": "youtube-api",
     "isLive": false,
-    "viewCount": 1231,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "viewCount": 1234,
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "id": "PYBfQZXFkYY",
@@ -7522,9 +7520,9 @@
     "category": "Gameplay",
     "spoiler": false,
     "createdAt": "2026-11-18T13:50:39.939Z",
-    "viewCount": 389778,
+    "viewCount": 389779,
     "isLive": false,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   },
   {
     "id": "BQvC8KDhgqw",
@@ -7538,6 +7536,6 @@
     "createdAt": "2026-11-18T13:49:29.867Z",
     "viewCount": 584646,
     "isLive": false,
-    "liveCheckedAt": "2026-12-17T00:48:45.516Z"
+    "liveCheckedAt": "2026-12-17T01:43:37.352Z"
   }
 ]
